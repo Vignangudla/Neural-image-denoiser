@@ -1,6 +1,5 @@
 
-# Denoising with GAN
-[Paper](https://uofi.box.com/shared/static/s16nc93x8j6ctd0ercx9juf5mqmqx4bp.pdf) | [Video](https://www.youtube.com/watch?v=Yh_Bsoe-Qj4)
+
 
 ## Introduction
 
@@ -8,9 +7,7 @@ Animation movie companies like Pixar and Dreamworks render their 3D scenes using
 
 We are proposing a neural network-based solution for reducing 8-16 hours to a couple of seconds using a Generative Adversarial Network. The main idea behind this proposed method is to render using a small number of samples per pixel (let's say 4 spp or 8 spp instead of 32K spp) and pass the noisy image to our network, which will generate a photorealistic image with high quality.
 
-# Demo Video [Link](https://www.youtube.com/watch?v=Yh_Bsoe-Qj4)
 
-[![Demo Video](https://img.youtube.com/vi/Yh_Bsoe-Qj4/0.jpg)](https://www.youtube.com/watch?v=Yh_Bsoe-Qj4)
 
 #### Table of Contents
 
@@ -75,13 +72,7 @@ We selected random 40 images from Pixar movies, added Gaussian noise of differen
 * Train the network for different types of noise.
 * Make it work on a real-time app.
 
-## Credits
 
-* [SRGAN](https://arxiv.org/pdf/1609.04802.pdf)
-* [Image De-raining using conditional generative adversarial network](https://arxiv.org/pdf/1701.05957.pdf)
-* [Creating photorealistic images from Gameboy camera](http://www.pinchofintelligence.com/photorealistic-neural-network-gameboy/)
-* [CS20SI](cs20si.stanford.edu)
-* [CS231n](https://cs231n.github.io/)
 
 
 Please note that this project is intended for personal experimentation and educational purposes.
